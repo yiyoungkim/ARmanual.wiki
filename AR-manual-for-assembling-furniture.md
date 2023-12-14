@@ -37,6 +37,9 @@
 3. 가구 모델링
    - 가구 모델링은 사용자에게 명확하고 자세한 조립 가이드를 제공하는 데 필요
  
+![image](https://github.com/yiyoungkim/ARmanual/assets/117592965/14495248-fb8c-469b-8291-496fa3dd6aec)
+![image](https://github.com/yiyoungkim/ARmanual/assets/117592965/6c562d62-cf0d-4b13-9306-dff1bc40a474)
+
 
 4. AR 환경 조정
    - AR 환경을 조절하여 실제 공간에 모델을 배치
